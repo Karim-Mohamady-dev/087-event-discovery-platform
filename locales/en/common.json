@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "skip": "Skip to content",
+    "browse": "Browse",
+    "how": "How it works",
+    "faq": "FAQ",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "filters": {
+    "all": "All",
+    "featured": "Featured",
+    "priceAsc": "Price, low to high",
+    "priceDesc": "Price, high to low",
+    "rating": "Highest rated",
+    "price": "Price",
+    "anyPrice": "Any price",
+    "date": "Date",
+    "anyDate": "Any date",
+    "clear": "Clear filters",
+    "saved": "Saved"
+  },
+  "card": {
+    "details": "Details",
+    "addCart": "Add to cart",
+    "save": "Save"
+  },
+  "detail": {
+    "reviewsNote": "sample reviews",
+    "action": "Register",
+    "close": "Close"
+  },
+  "form": {
+    "title": "Register for this event",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "date": "Preferred date (optional)",
+    "message": "Message",
+    "note": "Saved on this device only. Nothing is sent in this demo.",
+    "submit": "Save registration",
+    "errName": "Enter your name.",
+    "errEmail": "Enter a valid email address."
+  },
+  "cart": {
+    "open": "Open cart",
+    "title": "Your cart",
+    "demoNote": "Demo checkout. No payment is taken.",
+    "doneTitle": "Demo order saved",
+    "doneBody": "Your demo order was saved in this browser. No payment was taken.",
+    "continue": "Continue browsing",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the catalogue",
+    "total": "Total",
+    "checkout": "Place demo order",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove item"
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "Are these real events?",
+        "a": "No. All events are sample data for demonstration, and no ticket is issued."
+      },
+      {
+        "q": "How does registration work?",
+        "a": "Open an event and fill in the form. The registration is saved in your browser."
+      },
+      {
+        "q": "Do events cost money?",
+        "a": "Prices shown are demo values. No payment is taken in this demo."
+      },
+      {
+        "q": "Can I filter by date?",
+        "a": "Yes. Use the date filter above the list to see events on one day."
+      },
+      {
+        "q": "Can I save an event for later?",
+        "a": "Yes. Use the heart on any card. Saved events stay in your browser."
+      },
+      {
+        "q": "Is my registration shared?",
+        "a": "No. Nothing leaves your device in this demo."
+      }
+    ]
+  },
+  "footer": {
+    "demo": "Demo project. Sample data only.",
+    "privacy": "Privacy policy",
+    "terms": "Terms",
+    "demo404": "Demo 404 page"
+  },
+  "legal": {
+    "privacyBody": "This is a demo project. It stores your language choice, favourites, cart and form entries in your browser only. No personal data is sent to any server.",
+    "termsBody": "This is a demo project with sample listings and demo prices. Nothing on this site is a real offer, a real booking or a real purchase."
+  },
+  "states": {
+    "loading": "Loading listings",
+    "emptyTitle": "No results match your filters",
+    "emptyBody": "Try a different search word, or clear the filters to see the full list again.",
+    "emptyAction": "Clear filters",
+    "saveError": "Saving failed. Your browser storage may be full or unavailable.",
+    "savedNote": "Requests saved on this device:"
+  },
+  "cookie": {
+    "title": "Cookies in this demo",
+    "body": "This demo stores preferences in your browser only. Accept to remember your choices on this device.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "toast": {
+    "addedCart": "Added to cart.",
+    "formSaved": "Saved on this device.",
+    "orderSaved": "Demo order saved."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The link you followed is not part of this demo. Go back to the main page to continue browsing.",
+    "back": "Back to the main page"
+  },
+  "brand": {
+    "name": "Gatherly"
+  },
+  "hero": {
+    "badge": "Demo platform",
+    "title": "Find something worth going out for",
+    "subtitle": "Concerts, workshops, markets and talks near you. Filter by date and category, read the details, and register in a minute.",
+    "cta": "Discover events",
+    "proof": "Sample events for demonstration. Registration is saved on your device and no ticket is issued."
+  },
+  "tagline": "A good evening starts with a good plan. Pick a date, pick a place, and show up.",
+  "benefits": {
+    "title": "Why this works",
+    "items": [
+      "Filter by date",
+      "Clear event details",
+      "Registration saved locally"
+    ],
+    "descs": [
+      "Pick a day and see only what is on.",
+      "Time, place, price and what is included are on the card.",
+      "Your registration is stored in your browser."
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      "Search by date or category",
+      "Open the event",
+      "Register"
+    ],
+    "descs": [
+      "Use the filters to narrow the list.",
+      "Read the time, place and price.",
+      "Fill in the short form. It is saved on your device."
+    ]
+  },
+  "listings": {
+    "title": "Upcoming events",
+    "subtitle": "Sample events. Open one to read details and register.",
+    "searchLabel": "Search listings",
+    "searchPlaceholder": "Search by name, place or keyword",
+    "results": "results"
+  },
+  "final": {
+    "title": "Your weekend starts here",
+    "body": "Browse sample events, pick a date, and register. Your registration stays on your device.",
+    "cta": "Discover events"
+  }
+}
